@@ -18,45 +18,24 @@ p{max-width:65ch}
 .narrow{max-width:47rem}
 .skip{position:absolute;inset:.5rem auto auto .5rem;transform:translateY(-150%);z-index:5}
 .skip:focus{transform:none}
-.site-header{background:var(--white);border-bottom:1px solid var(--line)}
-.head{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1rem;padding-block:.9rem;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:.65rem;color:var(--ink);font-weight:750;text-decoration:none}
-.brand img{width:2.4rem}
 nav ul,.site-footer ul{display:flex;flex-wrap:wrap;gap:.15rem .65rem;list-style:none;padding:0;margin:0}
 nav a,.site-footer a{display:inline-block;padding:.38rem .26rem;font-size:.92rem;color:var(--ink)}
 nav a:not([aria-current]){text-decoration:none}
 nav a[aria-current]{color:var(--accent);font-weight:750}
-.eyebrow{font-weight:750;letter-spacing:.11em;text-transform:uppercase;font-size:.76rem;color:var(--green)}
 .lead{font-size:clamp(1rem,2vw,1.22rem);color:var(--muted)}
-.hero,.split{display:grid;grid-template-columns:1.16fr 1fr;align-items:center;gap:clamp(1.5rem,5vw,4rem)}
-.hero{padding-block:clamp(2rem,7vw,5.25rem)}
-.hero-art{margin:0;border-radius:var(--radius) var(--radius) 4rem var(--radius);overflow:hidden;background:var(--soft)}
-.hero-art img{aspect-ratio:1.23;object-fit:cover}
 .actions{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;margin-top:1.3rem}
 .button,.contact-submit-button{display:inline-flex;align-items:center;min-height:44px;padding:.55rem .95rem;border:1px solid var(--accent);border-radius:.5rem;background:var(--accent);color:white;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}
 .button:hover,.contact-submit-button:hover{background:#5b2b1d}
-.button.alt{background:transparent;color:var(--accent)}
-.button.alt:hover{background:var(--soft)}
-.band{background:var(--soft);border-block:1px solid var(--line)}
 .section,.page{padding-block:clamp(2rem,5.5vw,4rem)}
 .page h1{font-size:clamp(2.1rem,5.4vw,3.8rem)}
 .stack{display:grid;gap:1.1rem;margin-top:1.4rem}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
-.card,.panel,.contact-form-container{min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}
-.card{overflow:hidden;display:flex;flex-direction:column}
-.card img{aspect-ratio:1.6;object-fit:cover}
-.card-copy,.panel,.contact-form-container{padding:clamp(1rem,2.6vw,1.55rem)}
-.card-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1}
-.card-link{margin-top:auto;font-weight:750}
+.panel,.contact-form-container{min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}
+.panel,.contact-form-container{padding:clamp(1rem,2.6vw,1.55rem)}
 .service{scroll-margin:1rem}
-.service .eyebrow{color:var(--accent)}
 .subnav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:1.2rem 0}
 .steps{padding-left:1.35rem}
 .steps li{padding-left:.2rem;margin-bottom:.95rem}
 .steps li::marker{font-weight:800;color:var(--accent)}
-details{padding:.75rem 0;border-bottom:1px solid var(--line)}
-details p{padding-top:.6rem}
-summary{font-weight:750;cursor:pointer}
 .site-footer{background:var(--white);border-top:1px solid var(--line);padding-block:1.5rem}
 .foot{display:flex;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap}
 .small{font-size:.92rem;color:var(--muted)}
@@ -68,6 +47,34 @@ summary{font-weight:750;cursor:pointer}
 .contact-form select,.contact-form textarea{width:100%;padding:.55rem;border:1px solid #8b7969;border-radius:.4rem;background:var(--white);color:var(--ink);font:inherit}
 .contact-form textarea{resize:vertical}
 #composer-status:not(:empty){margin:.8rem 0 0;color:var(--green)}
-@media(max-width:48rem){.hero,.split,.contact-layout{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-art{max-width:34rem}.head{align-items:flex-start}}
-/* Σε μικρές οθόνες οι σύνδεσμοι χωρούν σε δύο σειρές. */
-@media(max-width:25rem){nav ul{gap:0 .4rem}nav a{font-size:.84rem}}
+
+/* Το ίδιο μενού, με το αρχικό χρώμα και την ίδια σειρά σε όλες τις σελίδες. */
+.original-header{width:100%;background:#a36206}
+.menu{display:flex;justify-content:center;padding-block:1rem}
+.menu ul{gap:0}
+.menu a{padding:.5rem 1rem;color:#020617;font-size:1rem;text-decoration:none}
+.menu a.active{background:#0d6efd;color:#fff;border-radius:.375rem}
+.menu a.active{font-weight:400}
+.original-header .container{margin:0 auto;padding:0 16px}
+@media(max-width:480px){.menu a{padding:.45rem .7rem}}
+
+/* Οι εσωτερικές σελίδες χρησιμοποιούν τα χρώματα των καρτών της αρχικής. */
+.interior{--paper:#f7f3ed;--white:#fff;--line:#ead9c5;--accent:#7f4c05;display:flex;flex-direction:column;min-height:100vh}
+.interior main{flex:1}
+.interior h1,.interior h2{font-family:inherit;letter-spacing:normal}
+.interior h1{font-size:clamp(2rem,4vw,2.65rem)}
+.interior h2{font-size:clamp(1.3rem,3vw,1.65rem)}
+.interior .button,.interior .contact-submit-button{border-radius:999px}
+.interior .panel,.interior .contact-form-container{box-shadow:0 12px 35px #0f172a0d}
+.interior .small{margin-top:1.2rem}
+.interior .subnav a{border:1px solid var(--line);border-radius:999px;background:#fff;padding:.35rem .8rem}
+.interior .service{display:grid;grid-template-columns:12rem 1fr;gap:1.25rem}
+.service img{height:100%;max-height:215px;object-fit:cover;border-radius:.75rem}
+.interior .steps{padding-left:clamp(2.4rem,5vw,3rem)}
+.interior .contact-layout aside{background:#1f2937;color:#fff}
+.interior .contact-layout aside a{color:#f3d9b6}
+.interior details{padding:.6rem 0;border-top:1px solid var(--line)}
+.interior details p{margin:.5rem 0 0}
+.interior summary{font-weight:650;cursor:pointer}
+@media(max-width:48rem){.contact-layout{grid-template-columns:1fr}}
+@media(max-width:36rem){.interior .service{grid-template-columns:1fr}.service img{aspect-ratio:16/9}}

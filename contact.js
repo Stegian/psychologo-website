@@ -65,5 +65,13 @@
 
   // Δεν υπάρχει αποστολή. Η JavaScript ενεργοποιεί μόνο τη σύνταξη του κειμένου.
   clearResult();
+  // Αν ήρθατε από μια υπηρεσία, προεπιλέγεται μόνο γνωστό θέμα.
+  function preselect() {
+    const topic = location.hash.slice(1);
+    subject.value = texts.has(topic) ? topic : "";
+    clearResult();
+  }
+  preselect();
+  window.addEventListener("hashchange", preselect);
   fields.disabled = false;
 })();

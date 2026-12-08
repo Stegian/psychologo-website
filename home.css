@@ -1,11 +1,6 @@
 /* Αρχική μακέτα του Στέλιου. Οι λίγοι κανόνες του μενού φορτώνουν τοπικά. */
 body{background:#fff;color:#212529;font:1rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.original-header{width:100%;background:#a36206}
-.menu{display:flex;justify-content:center;padding-block:1rem}
-.menu ul{gap:0}
-.menu a{padding:.5rem 1rem;color:#020617;font-size:1rem;text-decoration:none}
-.menu a.active,.btn-primary{background:#0d6efd;color:#fff;border-radius:.375rem}
-.menu a.active{font-weight:400}
+.btn-primary{background:#0d6efd;color:#fff;border-radius:.375rem}
 .btn-primary{display:inline-block;border:1px solid #0d6efd;padding:.375rem .75rem;text-decoration:none}
 .btn-primary:hover{background:#0b5ed7}
 #main{padding-block:3rem}
@@ -389,5 +384,4 @@ button{font-family:inherit}
   .contact-section{padding:65px 16px}
   .contact-form-container{padding:26px 20px}
   .contact-details{padding:26px 22px}
-  .menu a{padding:.45rem .7rem}
 }

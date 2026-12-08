@@ -16,28 +16,39 @@
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="interior">
   <a class="skip button" href="#main">Μετάβαση στο περιεχόμενο</a>
-  <header class="site-header">
-    <div class="wrap head">
-      <a class="brand" href="index.html"><img src="images/mark.svg" width="48" height="48" alt="">Χριστίνα Καλαμπόκη</a>
-      <nav aria-label="Κύρια πλοήγηση"><ul>
-        <li><a href="index.html">Αρχική</a></li>
-        <li><a href="Biografiko.html">Σχετικά</a></li>
-        <li><a href="Ypiresies.html" aria-current="page">Υπηρεσίες</a></li>
-        <li><a href="Diadikasia.html">Πρώτη συνεδρία</a></li>
-        <li><a href="Articles.html">Άρθρα</a></li>
-        <li><a href="Epikoinonia.html">Επικοινωνία</a></li>
-      </ul></nav>
+  <header class="original-header">
+    <div class="container">
+      <nav class="menu" aria-label="Κύρια πλοήγηση">
+        <ul class="nav nav-pills">
+          <li class="nav-item"><a href="index.html" class="nav-link">Αρχική</a></li>
+          <li class="nav-item"><a href="Biografiko.html" class="nav-link">Βιογραφικό</a></li>
+          <li class="nav-item"><a href="Diadikasia.html" class="nav-link">Διαδικασία</a></li>
+          <li class="nav-item"><a href="Ypiresies.html" class="nav-link active" aria-current="page">Υπηρεσίες</a></li>
+          <li class="nav-item"><a href="Articles.html" class="nav-link">Άρθρα</a></li>
+          <li class="nav-item"><a href="Epikoinonia.html" class="nav-link">Επικοινωνία</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
   <main id="main">
-<div class="page wrap narrow"><h1>Υπηρεσίες</h1>
+    <!-- Περιεχόμενο σελίδας: επικεφαλίδα και βασικές ενότητες. -->
+<div class="page wrap"><h1>Υπηρεσίες</h1>
 <p class="lead">Μπορεί να θέλετε να μιλήσετε μόνοι σας, μαζί με τον άνθρωπό σας ή να ενημερωθείτε για μια ομάδα. Δείτε τι περιλαμβάνει κάθε μορφή συνεδρίας.</p>
 <div class="subnav"><a href="#atomikes">Ατομικές συνεδρίες</a> <a href="#zevgous">Συνεδρίες ζεύγους</a> <a href="#omadikes">Ομαδικές συνεδρίες</a></div>
-<div class="stack"><section class="panel service" id="atomikes"><h2>Ατομικές συνεδρίες</h2><p>Χρόνος για να συζητήσετε όσα σας δυσκολεύουν αυτή την περίοδο. Μπορεί να είναι μια αλλαγή που δεν περιμένατε, μια σχέση που σας απασχολεί ή μια ένταση που κουβαλάτε στην καθημερινότητα. Ξεκινάμε από αυτό που έχει σημασία για εσάς.</p><a href="Epikoinonia.html">Επικοινωνία για πληροφορίες</a></section>
-<section class="panel service" id="zevgous"><h2>Συνεδρίες ζεύγους</h2><p>Μια συζήτηση όπου μπορούν να ακουστούν και οι δύο πλευρές. Μερικές φορές μια συζήτηση καταλήγει ξανά στο ίδιο σημείο. Στη συνεδρία μπορείτε να δείτε πού δυσκολεύεται η επικοινωνία και τι θα θέλατε να είναι διαφορετικό.</p><a href="Epikoinonia.html">Επικοινωνία για πληροφορίες</a></section>
-<section class="panel service" id="omadikes"><h2>Ομαδικές συνεδρίες</h2><p>Μοιραστείτε εμπειρίες και ακούστε πώς τις βλέπουν άλλοι άνθρωποι. Στην ομάδα μπορείτε να ακούσετε πώς βιώνουν άλλοι παρόμοιες δυσκολίες και να μοιραστείτε κάτι δικό σας, όταν νιώσετε έτοιμοι. Αν σας ενδιαφέρει αυτή η μορφή συνεδρίας, μπορείτε να ζητήσετε πληροφορίες για το θέμα της ομάδας και τον τρόπο συμμετοχής.</p><a href="Epikoinonia.html">Επικοινωνία για πληροφορίες</a></section></div>
+<div class="stack"><section class="panel service" id="atomikes">
+  <img src="images/individual-therapy-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async">
+  <div><h2>Ατομικές συνεδρίες</h2><p>Μπορεί να είναι μια αλλαγή που δεν περιμένατε, μια σχέση που σας απασχολεί ή μια ένταση που κουβαλάτε στην καθημερινότητα. Ξεκινάμε από αυτό που έχει σημασία για εσάς.</p><a href="Epikoinonia.html#individual">Επικοινωνία για πληροφορίες</a></div>
+</section>
+<section class="panel service" id="zevgous">
+  <img src="images/couples-therapy-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async">
+  <div><h2>Συνεδρίες ζεύγους</h2><p>Μερικές φορές μια συζήτηση καταλήγει ξανά στο ίδιο σημείο. Στη συνεδρία μπορείτε να δείτε πού δυσκολεύεται η επικοινωνία και τι θα θέλατε να είναι διαφορετικό.</p><a href="Epikoinonia.html#couples">Επικοινωνία για πληροφορίες</a></div>
+</section>
+<section class="panel service" id="omadikes">
+  <img src="images/group-therapy-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async">
+  <div><h2>Ομαδικές συνεδρίες</h2><p>Στην ομάδα μπορείτε να ακούσετε πώς βιώνουν άλλοι παρόμοιες δυσκολίες και να μοιραστείτε κάτι δικό σας, όταν νιώσετε έτοιμοι. Αν σας ενδιαφέρει αυτή η μορφή συνεδρίας, μπορείτε να ζητήσετε πληροφορίες για το θέμα της ομάδας και τον τρόπο συμμετοχής.</p><a href="Epikoinonia.html#group">Επικοινωνία για πληροφορίες</a></div>
+</section></div>
 </div>
   </main>
   <footer class="site-footer">

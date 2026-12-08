@@ -15,95 +15,213 @@
   <meta property="og:description" content="Ατομικές συνεδρίες, συνεδρίες ζεύγους και ομαδικές συναντήσεις. Μάθετε πώς γίνεται η πρώτη γνωριμία με την ψυχολόγο Χριστίνα Καλαμπόκη.">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="contact.js" defer></script>
   <script src="carousel.js" defer></script>
 </head>
 <body>
   <a class="skip button" href="#main">Μετάβαση στο περιεχόμενο</a>
-  <header class="site-header">
-    <div class="wrap head">
-      <a class="brand" href="index.html"><img src="images/mark.svg" width="48" height="48" alt="">Χριστίνα Καλαμπόκη</a>
-      <nav aria-label="Κύρια πλοήγηση"><ul>
-        <li><a href="index.html" aria-current="page">Αρχική</a></li>
-        <li><a href="Biografiko.html">Σχετικά</a></li>
-        <li><a href="Ypiresies.html">Υπηρεσίες</a></li>
-        <li><a href="Diadikasia.html">Πρώτη συνεδρία</a></li>
-        <li><a href="Articles.html">Άρθρα</a></li>
-        <li><a href="Epikoinonia.html">Επικοινωνία</a></li>
-      </ul></nav>
+  <header class="original-header">
+    <div class="container">
+      <nav class="menu" aria-label="Κύρια πλοήγηση">
+        <ul class="nav nav-pills">
+          <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">Αρχική</a></li>
+          <li class="nav-item"><a href="Biografiko.html" class="nav-link">Βιογραφικό</a></li>
+          <li class="nav-item"><a href="Diadikasia.html" class="nav-link">Διαδικασία</a></li>
+          <li class="nav-item"><a href="Ypiresies.html" class="nav-link">Υπηρεσίες</a></li>
+          <li class="nav-item"><a href="Articles.html" class="nav-link">Άρθρα</a></li>
+          <li class="nav-item"><a href="Epikoinonia.html" class="nav-link">Επικοινωνία</a></li>
+        </ul>
+      </nav>
     </div>
+
+    <section class="header-carousel" aria-label="Καρουζέλ φωτογραφιών">
+      <div class="carousel-track" aria-hidden="true">
+        <!-- Οι φωτογραφίες έχουν την αρχική σειρά. -->
+        <div class="slide" data-position="center">
+          <img src="images/image1.jpg" alt="" fetchpriority="high">
+        </div>
+        <div class="slide" data-position="next">
+          <img src="images/image2.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image3.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image4.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image5.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image6.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image7.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image8.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image9.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image10.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image11.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image12.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image13.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image14.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image15.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="off">
+          <img src="images/image16.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="slide" data-position="prev">
+          <img src="images/image17.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="carousel-controls" hidden>
+        <button type="button" class="slider-nav slider-nav--prev" aria-label="Προηγούμενη φωτογραφία">‹</button>
+        <button type="button" class="slider-nav slider-nav--next" aria-label="Επόμενη φωτογραφία">›</button>
+        <div class="dots-wrapper"><div class="dots" role="group" aria-label="Επιλογή φωτογραφίας"></div></div>
+        <button type="button" class="carousel-toggle">Παύση</button>
+      </div>
+    </section>
   </header>
-  <main id="main">
-    <!-- Το αρχικό καρουζέλ, με τις φωτογραφίες στην ίδια σειρά. -->
-    <section class="photo-carousel" aria-label="Καρουζέλ φωτογραφιών">
-      <div class="photo-track" aria-hidden="true">
-        <div class="photo-slide" data-position="center"><img src="images/image1.jpg" width="960" height="325" alt="" fetchpriority="high"></div>
-        <div class="photo-slide" data-position="next"><img src="images/image2.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image3.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image4.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image5.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image6.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image7.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image8.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image9.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image10.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image11.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image12.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image13.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image14.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image15.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="off"><img src="images/image16.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-        <div class="photo-slide" data-position="prev"><img src="images/image17.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="photo-controls wrap" hidden>
-        <button type="button" class="photo-prev" aria-label="Προηγούμενη φωτογραφία">‹</button>
-        <div class="photo-dots" role="group" aria-label="Επιλογή φωτογραφίας"></div>
-        <button type="button" class="photo-next" aria-label="Επόμενη φωτογραφία">›</button>
-        <button type="button" class="photo-toggle">Παύση</button>
-      </div>
+
+  <main id="main" class="container">
+    <section class="intro text-center" itemscope itemtype="https://schema.org/Person">
+      <h1 itemprop="name">Χριστίνα Καλαμπόκη</h1>
+      <h2 itemprop="jobTitle">Ψυχολόγος</h2>
+      <p>
+        Ψυχολογική υποστήριξη με σεβασμό, εμπιστευτικότητα και ασφάλεια.
+      </p>
+      <a href="#contact" class="btn btn-primary">
+        Κλείστε ραντεβού
+      </a>
     </section>
-    <section class="hero wrap" aria-labelledby="home-title" itemscope itemtype="https://schema.org/Person">
-      <div>
-        <p class="eyebrow" itemprop="jobTitle">Ψυχολόγος</p>
-        <h1 id="home-title" itemprop="name">Χριστίνα Καλαμπόκη</h1>
-        <p class="lead">Αν κάτι σας απασχολεί και θέλετε να το συζητήσετε, εδώ μπορείτε να μάθετε πώς γίνεται μια πρώτη συνάντηση και ποιες μορφές υποστήριξης υπάρχουν.</p>
-        <div class="actions"><a class="button" href="Diadikasia.html">Πώς ξεκινάμε</a> <a class="button alt" href="Epikoinonia.html">Επικοινωνία</a></div>
-      </div>
-      <figure class="hero-art"><img src="images/individual-therapy-480.webp" srcset="images/individual-therapy-480.webp 480w, images/individual-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 480px" width="480" height="480" alt="" loading="lazy" decoding="async"></figure>
+
+    <section class="services-section">
+        <div class="services-inner">
+          <div class="services-heading">
+            <h2 class="services-label">Υπηρεσίες</h2>
+            <p>
+              Κάθε θεραπευτική διαδικασία προσαρμόζεται στις ανάγκες
+              και στους προσωπικούς στόχους του κάθε ανθρώπου.
+            </p>
+          </div>
+          <div class="services-grid">
+            <a class="services-card" href="Ypiresies.html#atomikes">
+              <img src="images/individual-therapy-480.webp" srcset="images/individual-therapy-480.webp 480w, images/individual-therapy-840.webp 840w" sizes="(max-width: 850px) calc(100vw - 130px), 300px" class="services-image" alt="" loading="lazy" decoding="async">
+              <div>
+                <h3>
+                  Ατομικές Συνεδρίες
+                </h3>
+                <p>
+                  Ένας ασφαλής και εμπιστευτικός χώρος για προσωπική
+                  διερεύνηση, υποστήριξη και εξέλιξη.
+                </p>
+                <span class="services-link">
+                  Περισσότερα →
+                </span>
+              </div>
+            </a>
+            <a class="services-card" href="Ypiresies.html#zevgous">
+              <img src="images/couples-therapy-480.webp" srcset="images/couples-therapy-480.webp 480w, images/couples-therapy-840.webp 840w" sizes="(max-width: 850px) calc(100vw - 130px), 300px" class="services-image" alt="" loading="lazy" decoding="async">
+              <div>
+                <h3>
+                  Συνεδρίες Ζεύγους
+                </h3>
+                <p>
+                  Υποστήριξη του ζευγαριού για καλύτερη επικοινωνία,
+                  κατανόηση και διαχείριση των δυσκολιών.
+                </p>
+                <span class="services-link">
+                  Περισσότερα →
+                </span>
+              </div>
+            </a>
+            <a class="services-card" href="Ypiresies.html#omadikes">
+              <img src="images/group-therapy-480.webp" srcset="images/group-therapy-480.webp 480w, images/group-therapy-840.webp 840w" sizes="(max-width: 850px) calc(100vw - 130px), 300px" class="services-image" alt="" loading="lazy" decoding="async">
+              <div>
+                <h3>
+                  Ομαδικές Συνεδρίες
+                </h3>
+                <p>
+                  Μοίρασμα εμπειριών και προσωπική ανάπτυξη μέσα σε
+                  ένα ασφαλές και υποστηρικτικό περιβάλλον.
+                </p>
+                <span class="services-link">
+                  Περισσότερα →
+                </span>
+              </div>
+            </a>
+          </div>
+          <a href="Ypiresies.html" class="services-button">
+            Δείτε όλες τις υπηρεσίες
+          </a>
+        </div>
     </section>
-    <!-- Κάθε κάρτα οδηγεί στη δική της ενότητα. -->
-    <section class="band section" aria-labelledby="services-title">
-      <div class="wrap">
-        <p class="eyebrow">Υπηρεσίες</p>
-        <h2 id="services-title">Ποια συνεδρία σας ταιριάζει;</h2>
-        <div class="grid">
-      <article class="card">
-        <img src="images/individual-therapy-480.webp" srcset="images/individual-therapy-480.webp 480w, images/individual-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 350px" width="480" height="480" alt="" loading="lazy" decoding="async">
-        <div class="card-copy"><h3>Ατομικές συνεδρίες</h3><p>Χρόνος για να συζητήσετε όσα σας δυσκολεύουν αυτή την περίοδο.</p>
-          <a class="card-link" href="Ypiresies.html#atomikes" aria-label="Περισσότερα: Ατομικές συνεδρίες">Περισσότερα →</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="images/couples-therapy-480.webp" srcset="images/couples-therapy-480.webp 480w, images/couples-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 350px" width="480" height="480" alt="" loading="lazy" decoding="async">
-        <div class="card-copy"><h3>Συνεδρίες ζεύγους</h3><p>Μια συζήτηση όπου μπορούν να ακουστούν και οι δύο πλευρές.</p>
-          <a class="card-link" href="Ypiresies.html#zevgous" aria-label="Περισσότερα: Συνεδρίες ζεύγους">Περισσότερα →</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="images/group-therapy-480.webp" srcset="images/group-therapy-480.webp 480w, images/group-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 350px" width="480" height="480" alt="" loading="lazy" decoding="async">
-        <div class="card-copy"><h3>Ομαδικές συνεδρίες</h3><p>Μοιραστείτε εμπειρίες και ακούστε πώς τις βλέπουν άλλοι άνθρωποι.</p>
-          <a class="card-link" href="Ypiresies.html#omadikes" aria-label="Περισσότερα: Ομαδικές συνεδρίες">Περισσότερα →</a>
-        </div>
-      </article>
-        </div>
+    <section class="contact-section" id="contact">
+      <div class="contact-heading">
+        <p class="contact-label">Επικοινωνία</p>
+        <h2>Ας κάνουμε το πρώτο βήμα</h2>
+        <p>Μια απλή ερώτηση για τη διαθεσιμότητα αρκεί για να ξεκινήσει η συζήτηση.</p>
       </div>
-    </section>
-    <section class="section wrap narrow" aria-labelledby="faq-title">
-      <p class="eyebrow">Πριν από την πρώτη συνάντηση</p>
-      <h2 id="faq-title">Συχνές ερωτήσεις</h2>
-      <details><summary>Πρέπει να ξέρω από πού να αρχίσω;</summary><p>Όχι. Μπορείτε να πείτε τι σας απασχολεί σήμερα, ακόμη κι αν δεν ξέρετε πώς να το εξηγήσετε.</p></details>
-<details><summary>Τι να γράψω στο πρώτο μήνυμα;</summary><p>Αρκεί να αναφέρετε ότι θέλετε πληροφορίες ή μια πρώτη συνάντηση. Μην συμπεριλάβετε στοιχεία υγείας ή προσωπικές λεπτομέρειες.</p></details>
-<details><summary>Μπορώ να ρωτήσω για διάρκεια και κόστος πριν αποφασίσω;</summary><p>Βεβαίως. Μπορείτε να ρωτήσετε για τη διάρκεια, το κόστος και τη διαθεσιμότητα στην πρώτη επικοινωνία.</p></details>
-<details><summary>Μπορώ να ρωτήσω για την εμπιστευτικότητα;</summary><p>Ναι. Στην πρώτη συνάντηση μπορείτε να ζητήσετε να σας εξηγηθούν οι κανόνες εμπιστευτικότητας και τα όριά τους.</p></details>
+      <div class="contact-grid">
+        <section id="contact-composer" class="contact-form-container" aria-labelledby="composer-title">
+          <h2 id="composer-title">Ετοιμάστε ένα μήνυμα επικοινωνίας</h2>
+          <p id="composer-note">Η αποστολή από τον ιστότοπο δεν είναι διαθέσιμη. Εδώ μπορείτε να ετοιμάσετε ένα σύντομο μήνυμα και να το αντιγράψετε. Δεν αποστέλλεται ούτε αποθηκεύεται από τον ιστότοπο.</p>
+          <noscript><p>Για να ετοιμάσετε το μήνυμα στην προεπισκόπηση, χρειάζεται να είναι ενεργή η JavaScript.</p></noscript>
+          <fieldset id="composer-fields" class="contact-form" disabled aria-describedby="composer-note">
+            <legend>Τι θα θέλατε να ρωτήσετε;</legend>
+            <div class="contact-form-group">
+              <label for="composer-subject">Θέμα</label>
+              <select id="composer-subject" required>
+                <option value="" selected disabled>Επιλέξτε θέμα</option>
+                <option value="appointment">Πρώτη συνάντηση</option>
+                <option value="individual">Ατομικές συνεδρίες</option>
+                <option value="couples">Συνεδρίες ζεύγους</option>
+                <option value="group">Ομαδικές συνεδρίες</option>
+              </select>
+            </div>
+            <div class="contact-form-group">
+              <label for="composer-availability">Πότε σας εξυπηρετεί; (προαιρετικό)</label>
+              <select id="composer-availability">
+                <option value="" selected>Χωρίς προτίμηση</option>
+                <option value="morning">Πρωί</option>
+                <option value="afternoon">Απόγευμα</option>
+              </select>
+            </div>
+            <button id="composer-generate" class="contact-submit-button" type="button">Δημιουργία μηνύματος</button>
+            <div id="composer-result" hidden>
+              <div class="contact-form-group">
+                <label for="composer-message">Το μήνυμά σας (δεν έχει αποσταλεί)</label>
+                <textarea id="composer-message" rows="5" readonly spellcheck="false" autocomplete="off"></textarea>
+              </div>
+              <button id="composer-copy" class="contact-submit-button" type="button">Αντιγραφή μηνύματος</button>
+            </div>
+          </fieldset>
+          <p id="composer-status" role="status" aria-atomic="true"></p>
+        </section>
+        <aside class="contact-details">
+          <h3>Στοιχεία επικοινωνίας</h3>
+          <p>Το τηλέφωνο, το email και οι οδηγίες θα προστεθούν μόλις επιβεβαιωθούν.</p>
+          <p>Στο πρώτο μήνυμα δεν χρειάζεται να αναφέρετε πληροφορίες για την υγεία σας.</p>
+          <a href="Epikoinonia.html">Περισσότερα για την επικοινωνία →</a>
+        </aside>
+      </div>
     </section>
   </main>
   <footer class="site-footer">

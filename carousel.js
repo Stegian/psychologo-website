@@ -1,9 +1,9 @@
 "use strict";
 
-const carousel = document.querySelector(".photo-carousel");
-const slides = [...carousel.querySelectorAll(".photo-slide")];
-const controls = carousel.querySelector(".photo-controls");
-const toggle = carousel.querySelector(".photo-toggle");
+const carousel = document.querySelector(".header-carousel");
+const slides = [...carousel.querySelectorAll(".slide")];
+const controls = carousel.querySelector(".carousel-controls");
+const toggle = carousel.querySelector(".carousel-toggle");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let current = 0;
 let timer;
@@ -13,10 +13,10 @@ let autoplay = !reducedMotion.matches;
 const dots = slides.map((_, i) => {
   const button = document.createElement("button");
   button.type = "button";
-  button.className = "photo-dot";
+  button.className = "dot";
   button.setAttribute("aria-label", `Φωτογραφία ${i + 1} από ${slides.length}`);
   button.addEventListener("click", () => select(i));
-  carousel.querySelector(".photo-dots").append(button);
+  carousel.querySelector(".dots").append(button);
   return button;
 });
 
@@ -25,6 +25,7 @@ function show(i) {
   slides.forEach((slide, n) => {
     const distance = (n - current + slides.length) % slides.length;
     slide.dataset.position = ["center", "next"][distance] || (distance === slides.length - 1 ? "prev" : "off");
+    dots[n].classList.toggle("dot--active", n === current);
     dots[n].setAttribute("aria-current", n === current ? "true" : "false");
   });
 }
@@ -39,8 +40,8 @@ function restart() {
 }
 
 function select(i) { show(i); restart(); }
-carousel.querySelector(".photo-prev").addEventListener("click", () => select(current - 1));
-carousel.querySelector(".photo-next").addEventListener("click", () => select(current + 1));
+carousel.querySelector(".slider-nav--prev").addEventListener("click", () => select(current - 1));
+carousel.querySelector(".slider-nav--next").addEventListener("click", () => select(current + 1));
 slides.forEach((slide, i) => slide.addEventListener("click", () => select(i)));
 toggle.addEventListener("click", () => { autoplay = !autoplay; restart(); });
 carousel.addEventListener("keydown", (event) => {

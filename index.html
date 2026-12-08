@@ -16,7 +16,6 @@
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
-  <script src="contact.js" defer></script>
   <script src="carousel.js" defer></script>
 </head>
 <body>
@@ -108,7 +107,7 @@
         Ψυχολογική υποστήριξη με σεβασμό, εμπιστευτικότητα και ασφάλεια.
       </p>
       <a href="#contact" class="btn btn-primary">
-        Κλείστε ραντεβού
+        Επικοινωνήστε για ραντεβού
       </a>
     </section>
 
@@ -180,40 +179,13 @@
         <p>Μια απλή ερώτηση για τη διαθεσιμότητα αρκεί για να ξεκινήσει η συζήτηση.</p>
       </div>
       <div class="contact-grid">
-        <section id="contact-composer" class="contact-form-container" aria-labelledby="composer-title">
-          <h2 id="composer-title">Ετοιμάστε ένα μήνυμα επικοινωνίας</h2>
-          <p id="composer-note">Η αποστολή από τον ιστότοπο δεν είναι διαθέσιμη. Εδώ μπορείτε να ετοιμάσετε ένα σύντομο μήνυμα και να το αντιγράψετε. Δεν αποστέλλεται ούτε αποθηκεύεται από τον ιστότοπο.</p>
-          <noscript><p>Για να ετοιμάσετε το μήνυμα στην προεπισκόπηση, χρειάζεται να είναι ενεργή η JavaScript.</p></noscript>
-          <fieldset id="composer-fields" class="contact-form" disabled aria-describedby="composer-note">
-            <legend>Τι θα θέλατε να ρωτήσετε;</legend>
-            <div class="contact-form-group">
-              <label for="composer-subject">Θέμα</label>
-              <select id="composer-subject" required>
-                <option value="" selected disabled>Επιλέξτε θέμα</option>
-                <option value="appointment">Πρώτη συνάντηση</option>
-                <option value="individual">Ατομικές συνεδρίες</option>
-                <option value="couples">Συνεδρίες ζεύγους</option>
-                <option value="group">Ομαδικές συνεδρίες</option>
-              </select>
-            </div>
-            <div class="contact-form-group">
-              <label for="composer-availability">Πότε σας εξυπηρετεί; (προαιρετικό)</label>
-              <select id="composer-availability">
-                <option value="" selected>Χωρίς προτίμηση</option>
-                <option value="morning">Πρωί</option>
-                <option value="afternoon">Απόγευμα</option>
-              </select>
-            </div>
-            <button id="composer-generate" class="contact-submit-button" type="button">Δημιουργία μηνύματος</button>
-            <div id="composer-result" hidden>
-              <div class="contact-form-group">
-                <label for="composer-message">Το μήνυμά σας (δεν έχει αποσταλεί)</label>
-                <textarea id="composer-message" rows="5" readonly spellcheck="false" autocomplete="off"></textarea>
-              </div>
-              <button id="composer-copy" class="contact-submit-button" type="button">Αντιγραφή μηνύματος</button>
-            </div>
-          </fieldset>
-          <p id="composer-status" role="status" aria-atomic="true"></p>
+        <section class="panel contact-options" aria-labelledby="contact-options-title">
+          <h2 id="contact-options-title">Επικοινωνήστε για ραντεβού</h2>
+          <p>Μπορείτε να καλέσετε ή να στείλετε ένα σύντομο email για να ρωτήσετε για διαθεσιμότητα.</p>
+          <div class="actions">
+            <a class="button" href="tel:+302114092261">Καλέστε: 211 409 2261</a>
+            <a class="button" href="mailto:info@psychologo.gr">Στείλτε email: info@psychologo.gr</a>
+          </div>
         </section>
         <aside class="contact-details">
           <h3>Στοιχεία επικοινωνίας</h3>

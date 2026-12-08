@@ -375,16 +375,14 @@ button{font-family:inherit}
     align-items: stretch;
 }
 
-/* Το εργαλείο ετοιμάζει κείμενο μόνο τοπικά. Δεν υπάρχει χάρτης ή αποστολή. */
-.contact-form-container{padding:36px;background:#fff;border:1px solid #a362062e;box-shadow:0 12px 35px #0f172a14}
-.contact-form-container h2,.contact-details h3{font-size:1.6rem}
-.contact-submit-button{background:#a36206;border-color:#a36206;border-radius:999px}
-.contact-submit-button:hover{background:#7f4c05}
+/* Στοιχεία επικοινωνίας μέσα στην αρχική μακέτα. */
+.contact-options{padding:36px;background:#fff;border:1px solid #a362062e;box-shadow:0 12px 35px #0f172a14}
+.contact-options h2,.contact-details h3{font-size:1.6rem}
 .contact-details{padding:32px;background:#1f2937;color:#fff;border-radius:18px}
 .contact-details a{color:#f3d9b6}
 @media(max-width:850px){.contact-grid{grid-template-columns:1fr}}
 @media(max-width:480px){
   .contact-section{padding:65px 16px}
-  .contact-form-container{padding:26px 20px}
+  .contact-options{padding:26px 20px}
   .contact-details{padding:26px 22px}
 }

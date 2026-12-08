@@ -8,14 +8,13 @@
   <!-- Η έκδοση ελέγχου δεν πρέπει να εμφανίζεται στην αναζήτηση. -->
   <meta name="robots" content="noindex,follow">
   <title>Επικοινωνία | Χριστίνα Καλαμπόκη</title>
-  <meta name="description" content="Πληροφορίες για την πρώτη επικοινωνία με τη Χριστίνα Καλαμπόκη και προετοιμασία σύντομου μηνύματος χωρίς αποστολή προσωπικών στοιχείων.">
+  <meta name="description" content="Τηλέφωνο, email και οδηγίες για το γραφείο της ψυχολόγου Χριστίνας Καλαμπόκη στην Αγία Παρασκευή.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="el_GR">
   <meta property="og:title" content="Επικοινωνία | Χριστίνα Καλαμπόκη">
   <meta property="og:description" content="Πληροφορίες για την πρώτη επικοινωνία με τη Χριστίνα Καλαμπόκη και προετοιμασία σύντομου μηνύματος χωρίς αποστολή προσωπικών στοιχείων.">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="contact.js" defer></script>
 </head>
 <body class="interior">
   <a class="skip button" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -38,52 +37,24 @@
 <div class="page wrap"><h1>Επικοινωνία</h1>
 <p class="lead">Για μια πρώτη συνάντηση, μπορείτε να ξεκινήσετε με μια απλή ερώτηση για τη διαθεσιμότητα. Δεν χρειάζεται να περιγράψετε τι σας απασχολεί.</p>
 <div class="contact-layout">
-<section id="contact-composer" class="contact-form-container" aria-labelledby="composer-title">
-  <h2 id="composer-title">Ετοιμάστε ένα μήνυμα επικοινωνίας</h2>
-  <p id="composer-note">Η αποστολή από τον ιστότοπο δεν είναι διαθέσιμη. Εδώ μπορείτε να ετοιμάσετε ένα σύντομο μήνυμα και να το αντιγράψετε. Δεν αποστέλλεται ούτε αποθηκεύεται από τον ιστότοπο.</p>
-  <noscript><p>Για να ετοιμάσετε το μήνυμα στην προεπισκόπηση, χρειάζεται να είναι ενεργή η JavaScript.</p></noscript>
-  <fieldset id="composer-fields" class="contact-form" disabled aria-describedby="composer-note">
-    <legend>Τι θα θέλατε να ρωτήσετε;</legend>
-    <div class="contact-form-group">
-      <label for="composer-subject">Θέμα</label>
-      <select id="composer-subject" required>
-        <option value="" selected disabled>Επιλέξτε θέμα</option>
-        <option value="appointment">Πρώτη συνάντηση</option>
-        <option value="individual">Ατομικές συνεδρίες</option>
-        <option value="couples">Συνεδρίες ζεύγους</option>
-        <option value="group">Ομαδικές συνεδρίες</option>
-      </select>
-    </div>
-    <div class="contact-form-group">
-      <label for="composer-availability">Πότε σας εξυπηρετεί; (προαιρετικό)</label>
-      <select id="composer-availability">
-        <option value="" selected>Χωρίς προτίμηση</option>
-        <option value="morning">Πρωί</option>
-        <option value="afternoon">Απόγευμα</option>
-      </select>
-    </div>
-    <button id="composer-generate" class="contact-submit-button" type="button">Δημιουργία μηνύματος</button>
-    <div id="composer-result" hidden>
-      <div class="contact-form-group">
-        <label for="composer-message">Το μήνυμά σας (δεν έχει αποσταλεί)</label>
-        <textarea id="composer-message" rows="5" readonly spellcheck="false" autocomplete="off"></textarea>
-      </div>
-      <button id="composer-copy" class="contact-submit-button" type="button">Αντιγραφή μηνύματος</button>
-    </div>
-  </fieldset>
-  <p id="composer-status" role="status" aria-atomic="true"></p>
+<section class="panel contact-options" aria-labelledby="contact-options-title">
+  <h2 id="contact-options-title">Επικοινωνήστε για ραντεβού</h2>
+  <p>Μπορείτε να καλέσετε ή να στείλετε ένα σύντομο email για να ρωτήσετε για διαθεσιμότητα.</p>
+  <div class="actions">
+    <a class="button" href="tel:+302114092261">Καλέστε: 211 409 2261</a>
+    <a class="button" href="mailto:info@psychologo.gr">Στείλτε email: info@psychologo.gr</a>
+  </div>
 </section>
 
   <aside class="panel" aria-labelledby="office-title">
     <h2 id="office-title">Πού θα μας βρείτε</h2>
     <address>Δραγατσανίου 22, 153 43 Αγία Παρασκευή</address>
-    <!-- Εμφανίζεται μόνο εδώ. Ο χάρτης δεν λαμβάνει στοιχεία από τη φόρμα. -->
+    <!-- Ο χάρτης φορτώνεται μόνο στη σελίδα Επικοινωνία. -->
     <iframe class="office-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3143.1166419520932!2d23.8276118!3d38.021056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14a1990e6b47e671%3A0xc1a2cfa6e962dad7!2zzprOsc67zrHOvM-Az4zOus63IM6nz4HOuc-Dz4TOr869zrEgzqjPhc-Hzr_Ou8-MzrPOv8-C!5e0!3m2!1sel!2sgr!4v1785957583186!5m2!1sel!2sgr"
       title="Χάρτης γραφείου: Δραγατσανίου 22, Αγία Παρασκευή"
       loading="lazy" referrerpolicy="no-referrer"></iframe>
     <p><a href="https://maps.app.goo.gl/cG8YhKXCPxemazSG9" target="_blank" rel="noopener noreferrer">Οδηγίες στους Χάρτες Google ↗</a></p>
     <h2>Πριν επικοινωνήσετε</h2>
-    <p>Το τηλέφωνο και το email θα προστεθούν μόλις επιβεβαιωθούν.</p>
     <p>Μην κοινοποιείτε πληροφορίες υγείας ή άλλες προσωπικές λεπτομέρειες στο πρώτο μήνυμα.</p>
     <p>Ο ιστότοπος δεν είναι υπηρεσία έκτακτης ανάγκης. Σε άμεσο κίνδυνο στην Ελλάδα, καλέστε <a href="tel:112">112</a>.</p>
     <a href="Aporrito.html">Πώς λειτουργεί το απόρρητο</a>

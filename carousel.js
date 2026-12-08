@@ -22,9 +22,15 @@ const dots = slides.map((_, i) => {
 
 function show(i) {
   current = (i + slides.length) % slides.length;
+  const step = slides[0].offsetWidth * 0.75;
   slides.forEach((slide, n) => {
-    const distance = (n - current + slides.length) % slides.length;
-    slide.dataset.position = ["center", "next"][distance] || (distance === slides.length - 1 ? "prev" : "off");
+    let offset = (n - current + slides.length) % slides.length;
+    if (offset > slides.length / 2) offset -= slides.length;
+    const position = offset === 0 ? "center" : offset === -1 ? "prev" : offset === 1 ? "next" : "off";
+    // Οι αριθμοί υπολογίζονται τοπικά, χωρίς να χαλαρώνει η πολιτική ασφαλείας.
+    slide.style.setProperty("--shift", `${offset * step}px`);
+    slide.style.setProperty("--layer", slides.length - Math.abs(offset));
+    slide.dataset.position = position;
     dots[n].classList.toggle("dot--active", n === current);
     dots[n].setAttribute("aria-current", n === current ? "true" : "false");
   });
@@ -53,6 +59,7 @@ carousel.addEventListener("keydown", (event) => {
 ["pointerenter", "pointerleave", "focusin"].forEach(event => carousel.addEventListener(event, restart));
 carousel.addEventListener("focusout", () => setTimeout(restart, 0));
 document.addEventListener("visibilitychange", restart);
+window.addEventListener("resize", () => show(current));
 reducedMotion.addEventListener("change", () => { autoplay = !reducedMotion.matches; restart(); });
 controls.hidden = false;
 show(0);

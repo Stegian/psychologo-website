@@ -71,3 +71,23 @@ summary{font-weight:750;cursor:pointer}
 @media(max-width:48rem){.hero,.split,.contact-layout{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-art{max-width:34rem}.head{align-items:flex-start}}
 /* Σε μικρές οθόνες οι σύνδεσμοι χωρούν σε δύο σειρές. */
 @media(max-width:25rem){nav ul{gap:0 .4rem}nav a{font-size:.84rem}}
+
+/* Το αρχικό καρουζέλ: μία κεντρική φωτογραφία και δύο γειτονικές. */
+.photo-carousel{background:var(--soft);border-bottom:1px solid var(--line);padding:.75rem 0 1rem}
+.photo-track{position:relative;overflow:hidden;height:clamp(10rem,30vw,21.25rem)}
+.photo-slide{position:absolute;inset:50% auto auto 50%;width:min(60rem,86vw);aspect-ratio:960/325;transform:translate(-50%,-50%);border-radius:.7rem;overflow:hidden;background:var(--white);visibility:hidden;opacity:0;transition:opacity .45s,transform .45s}
+.photo-slide img{height:100%;object-fit:contain}
+.photo-slide[data-position=center]{visibility:visible;opacity:1;z-index:2;box-shadow:0 6px 20px #2f29222b}
+.photo-slide[data-position=prev],.photo-slide[data-position=next]{visibility:visible;opacity:.7;z-index:1;cursor:pointer}
+.photo-slide[data-position=prev]{transform:translate(-125%,-46%) scale(.92)}
+.photo-slide[data-position=next]{transform:translate(25%,-46%) scale(.92)}
+.photo-slide[data-position=center] img{animation:photo-zoom 4s ease-out both}
+@keyframes photo-zoom{to{transform:scale(1.07)}}
+.photo-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.25rem .4rem}
+.photo-controls button{font:inherit;cursor:pointer;color:var(--accent)}
+.photo-prev,.photo-next,.photo-toggle{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:.5rem;background:var(--white)}
+.photo-dots{display:flex;justify-content:center;flex-wrap:wrap;max-width:100%}
+.photo-dot{display:grid;place-items:center;width:22px;height:30px;padding:0;border:0;background:transparent}
+.photo-dot::before{content:"";width:8px;height:8px;border:1px solid var(--accent);border-radius:50%}
+.photo-dot[aria-current=true]::before{background:var(--accent)}
+@media(prefers-reduced-motion:reduce){.photo-slide{transition:none}.photo-slide[data-position=center] img{animation:none}}

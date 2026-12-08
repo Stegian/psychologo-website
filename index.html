@@ -15,6 +15,7 @@
   <meta property="og:description" content="Ατομικές συνεδρίες, συνεδρίες ζεύγους και ομαδικές συναντήσεις. Μάθετε πώς γίνεται η πρώτη γνωριμία με την ψυχολόγο Χριστίνα Καλαμπόκη.">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="carousel.js" defer></script>
 </head>
 <body>
   <a class="skip button" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -32,6 +33,34 @@
     </div>
   </header>
   <main id="main">
+    <!-- Το αρχικό καρουζέλ, με τις φωτογραφίες στην ίδια σειρά. -->
+    <section class="photo-carousel" aria-label="Καρουζέλ φωτογραφιών">
+      <div class="photo-track" aria-hidden="true">
+        <div class="photo-slide" data-position="center"><img src="images/image1.jpg" width="960" height="325" alt="" fetchpriority="high"></div>
+        <div class="photo-slide" data-position="next"><img src="images/image2.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image3.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image4.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image5.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image6.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image7.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image8.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image9.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image10.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image11.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image12.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image13.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image14.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image15.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="off"><img src="images/image16.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+        <div class="photo-slide" data-position="prev"><img src="images/image17.jpg" width="960" height="325" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="photo-controls wrap" hidden>
+        <button type="button" class="photo-prev" aria-label="Προηγούμενη φωτογραφία">‹</button>
+        <div class="photo-dots" role="group" aria-label="Επιλογή φωτογραφίας"></div>
+        <button type="button" class="photo-next" aria-label="Επόμενη φωτογραφία">›</button>
+        <button type="button" class="photo-toggle">Παύση</button>
+      </div>
+    </section>
     <section class="hero wrap" aria-labelledby="home-title" itemscope itemtype="https://schema.org/Person">
       <div>
         <p class="eyebrow" itemprop="jobTitle">Ψυχολόγος</p>
@@ -39,7 +68,7 @@
         <p class="lead">Αν κάτι σας απασχολεί και θέλετε να το συζητήσετε, εδώ μπορείτε να μάθετε πώς γίνεται μια πρώτη συνάντηση και ποιες μορφές υποστήριξης υπάρχουν.</p>
         <div class="actions"><a class="button" href="Diadikasia.html">Πώς ξεκινάμε</a> <a class="button alt" href="Epikoinonia.html">Επικοινωνία</a></div>
       </div>
-      <figure class="hero-art"><img src="images/individual-therapy-480.webp" srcset="images/individual-therapy-480.webp 480w, images/individual-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 480px" width="480" height="480" alt="" fetchpriority="high"></figure>
+      <figure class="hero-art"><img src="images/individual-therapy-480.webp" srcset="images/individual-therapy-480.webp 480w, images/individual-therapy-840.webp 840w" sizes="(max-width: 48rem) calc(100vw - 2rem), 480px" width="480" height="480" alt="" loading="lazy" decoding="async"></figure>
     </section>
     <!-- Κάθε κάρτα οδηγεί στη δική της ενότητα. -->
     <section class="band section" aria-labelledby="services-title">

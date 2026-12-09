@@ -251,48 +251,33 @@ header {
     gap: 24px;
 }
 
-.services-card {
-    min-height: 330px;
-    padding: 32px;
+ .services-card {
+    min-width: 0;
+    padding: 24px;
     border: 1px solid rgba(163, 98, 6, 0.18);
     border-radius: 18px;
-    background-color: #ffffff;
+    background: #fff;
     color: #1f2937;
     text-decoration: none;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 18px;
     box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease;
+    transition: transform .25s ease, box-shadow .25s ease;
 }
-
-.services-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14);
-    border-color: #a36206;
+.services-card:hover { transform: translateY(-4px); }
+.services-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
 }
-
-.services-card h3 {
-    margin: 28px 0 14px 0;
-    color: #1f2937;
-    font-size: 1.45rem;
-}
-
-.services-card p {
-    margin: 0;
-    color: #64676c;
-    line-height: 1.7;
-}
-
-.services-link {
-    display: inline-block;
-    margin-top: 32px;
-    color: #a36206;
-    font-weight: 700;
-}
+.services-content { display: flex; flex-direction: column; flex: 1; }
+.services-card h3 { margin: 0 0 12px; color: #1f2937; font-size: 1.45rem; }
+.services-card p { margin: 0; color: #64676c; line-height: 1.7; }
+.services-link { display: block; margin-top: auto; padding-top: 20px; color: #a36206; font-weight: 700; }
 
 .services-button {
     width: fit-content;
@@ -316,33 +301,8 @@ header {
     transform: translateY(-2px);
 }
 
-.services-image{
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-bottom: 20px;
-}
-
 @media (max-width: 850px) {
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .services-card {
-        min-height: 280px;
-    }
-}
-
-@media (max-width: 480px) {
-    .services-section {
-        padding: 65px 16px;
-    }
-
-    .services-card {
-        min-height: auto;
-        padding: 26px;
-    }
+    .services-grid { grid-template-columns: 1fr; }
 }
 
 /* ======Epikoinonia======= */
@@ -685,39 +645,56 @@ header {
 }
 
 @media (max-width: 480px) {
-
-    .contact-section {
-        padding: 65px 16px;
-    }
-
-    .contact-heading {
-        margin-bottom: 36px;
-    }
-
-    .contact-form-container {
-        padding: 26px 20px;
-    }
-
-    .contact-submit-button {
-        width: 100%;
-    }
-
-    .contact-map {
-        min-height: 290px;
-    }
-
-    .contact-map iframe {
-        min-height: 290px;
-    }
-
-    .contact-details {
-        padding: 26px 22px;
-    }
-
-    .contact-map-message {
-        right: 10px;
-        bottom: 10px;
-        font-size: 0.78rem;
-    }
-
+    .services-section { padding: 40px 12px; }
+    .services-heading { margin-bottom: 30px; }
+    .services-grid { gap: 18px; }
+    .services-card { padding: 16px; gap: 16px; }
+    .services-button { margin-top: 25px; }
+    .contact-section { padding: 40px 12px; }
+    .contact-form-container, .contact-details { padding: 20px; }
+    .contact-submit-button { max-width: 100%; }
+    .dots { gap: 4px; padding: 6px 8px; }
+    .dot { width: 8px; height: 8px; }
 }
+
+/* ===== NAVIGATION MENU ===== */
+
+.navbar {
+    background-color: #a36206;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.navbar .navbar-nav .nav-link {
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    background-color: #f7f3ed;
+    color: #a36206;
+}
+
+.navbar-toggler {
+    border-color: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+    .navbar-nav {
+        gap: 4px;
+        padding-top: 16px;
+    }
+}
+.navbar { --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E"); }
+.navbar .navbar-brand { color: #fff; }

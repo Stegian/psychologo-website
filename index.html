@@ -14,18 +14,54 @@
 <body>
 
   <header>
-    <div class="container">
-      <div class="d-flex justify-content-center py-3">
-        <ul class="nav nav-pills">
-          <li class="nav-item"><a href="index.html" class="nav-link active" aria-current="page">Αρχική</a></li>
-          <li class="nav-item"><a href="Biografiko.html" class="nav-link">Βιογραφικό</a></li>
-          <li class="nav-item"><a href="Diadikasia.html" class="nav-link">Διαδικασία</a></li>
-          <li class="nav-item"><a href="Ypiresies.html" class="nav-link">Υπηρεσίες</a></li>
-          <li class="nav-item"><a href="Articles.html" class="nav-link">Άρθρα</a></li>
-          <li class="nav-item"><a href="Epikoinonia.html" class="nav-link">Επικοινωνία</a></li>
-        </ul>
-      </div>
+    <nav class="navbar navbar-expand-md">
+  <div class="container">
+
+    <a class="navbar-brand d-md-none" href="index.html">
+      Χριστίνα Καλαμπόκη
+    </a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Μενού πλοήγησης">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center"
+         id="mainNavbar">
+
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link active" aria-current="page">Αρχική</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="Biografiko.html" class="nav-link">Βιογραφικό</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="Diadikasia.html" class="nav-link">Διαδικασία</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="Ypiresies.html" class="nav-link">Υπηρεσίες</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="Articles.html" class="nav-link">Άρθρα</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="Epikoinonia.html" class="nav-link">Επικοινωνία</a>
+        </li>
+      </ul>
+
     </div>
+  </div>
+</nav>
 
     <div class="header-carousel">
       <button class="slider-nav slider-nav--prev" aria-label="Προηγούμενη">‹</button>
@@ -111,9 +147,7 @@
     <section class="services-section">
         <div class="services-inner">
           <div class="services-heading"> 
-            <p class="services-label">
-              Υπηρεσίες
-            </p>
+            <h2>Υπηρεσίες</h2>
             <p> 
               Κάθε θεραπευτική διαδικασία προσαρμόζεται στις ανάγκες
               και στους προσωπικούς στόχους του κάθε ανθρώπου.
@@ -123,7 +157,7 @@
             <!-- Υπηρεσίες θα προστεθούν εδώ -->
             <a class="services-card" href="Ypiresies.html">
               <img src="images/individual-therapy.png" class="services-image" alt="Ατομικές Συνεδρίες"/>
-              <div>
+              <div class="services-content">
                 <h3>
                   Ατομικές Συνεδρίες
                 </h3>
@@ -138,7 +172,7 @@
             </a>
             <a class="services-card" href="Ypiresies.html">
               <img src="images/couples-therapy.png" class="services-image" alt="Συνεδρίες Ζεύγους"/>
-              <div>
+              <div class="services-content">
                 <h3>
                   Συνεδρίες Ζεύγους
                 </h3>
@@ -153,7 +187,7 @@
             </a>
             <a class="services-card" href="Ypiresies.html">
               <img src="images/group-therapy.png" class="services-image" alt="Ομαδικές Συνεδρίες"/>
-              <div>
+              <div class="services-content">
                 <h3>
                   Ομαδικές Συνεδρίες
                 </h3>
@@ -181,7 +215,7 @@
           Ας κάνουμε το πρώτο βήμα
         </h2>
         <p>
-          Συμπληρώστε τη φόρμα επικοινωνίας ή καλέστε με στο 210 1234567 για να κλείσουμε ένα ραντεβού.
+          Συμπληρώστε τη φόρμα επικοινωνίας ή καλέστε με στο 211 409 2261 για να κλείσουμε ένα ραντεβού.
         </p>
       </div>
 
@@ -276,6 +310,7 @@
           </div>
 
           <div class="contact-details">
+            <div class="contact-detail">
             <h4>
               Διεύθυνση
             </h4>
@@ -287,8 +322,8 @@
               <h4>
                 Τηλέφωνο
               </h4>
-              <a href="tel:+301234567">
-                +30 1234567
+              <a href="tel:+302114092261">
+                +302114092261
               </a>
             </div>
             
@@ -296,8 +331,8 @@
               <h4>
                 E-mail
               </h4>
-              <a href="mailto:example@gmail.com">
-                example@gmail.com
+              <a href="mailto:info@psychologo.gr">
+                info@psychologo.gr
               </a>
             </div>
             
@@ -310,6 +345,7 @@
             Οδηγίες μετάβασης
             <span aria-hidden="true">→</span>
           </a>
+          </div>
         </div>
       </div>
     </section>

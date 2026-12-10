@@ -108,7 +108,54 @@ document.addEventListener("DOMContentLoaded", () => {
             restartAutoPlay();
         });
     });
+    // Swipe για κινητές συσκευές
 
+let touchStartX = 0;
+let touchStartY = 0;
+
+track.addEventListener("touchstart", (event) => {
+    touchStartX = event.touches[0].clientX;
+    touchStartY = event.touches[0].clientY;
+}, { passive: true });
+
+track.addEventListener("touchend", (event) => {
+    const touchEndX = event.changedTouches[0].clientX;
+    const touchEndY = event.changedTouches[0].clientY;
+
+    const diffX = touchEndX - touchStartX;
+    const diffY = touchEndY - touchStartY;
+
+    if (Math.abs(diffX) > 50 &&
+        Math.abs(diffX) > Math.abs(diffY)) {
+
+        if (diffX < 0) {
+            goToSlide(currentIndex + 1);
+        } else {
+            goToSlide(currentIndex - 1);
+        }
+
+        restartAutoPlay();
+    }
+}, { passive: true });
+
+// Παύση του carousel κατά την αλληλεπίδραση
+
+const carousel = document.querySelector(".header-carousel");
+
+carousel.addEventListener("mouseenter", stopAutoPlay);
+carousel.addEventListener("mouseleave", startAutoPlay);
+
+carousel.addEventListener("touchstart", stopAutoPlay, {
+    passive: true
+});
+
+carousel.addEventListener("touchend", startAutoPlay, {
+    passive: true
+});
+
+carousel.addEventListener("touchcancel", startAutoPlay, {
+    passive: true
+});
     window.addEventListener("resize", updateSlides);
 
     // αρχικό layout + autoplay
